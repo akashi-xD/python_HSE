@@ -1,0 +1,88 @@
+{
+  "generated_at": "2026-12-19T10:41:41.415744+00:00",
+  "mode": "demo",
+  "sources": {
+    "suricata": {
+      "state": "ok",
+      "records": 30,
+      "skipped": 0
+    },
+    "virustotal": {
+      "state": "simulated",
+      "mode": "fixture",
+      "records": 4
+    }
+  },
+  "thresholds": {
+    "min_alerts": 2,
+    "dns_threshold": 5
+  },
+  "telegram": "disabled",
+  "findings": [
+    {
+      "ip": "1.1.1.1",
+      "alerts": 10,
+      "dns_requests": 0,
+      "severity": 1.0,
+      "malicious": 5,
+      "frequency_factor": 1.0,
+      "reputation_factor": 1.0,
+      "risk_score": 100.0,
+      "level": "critical",
+      "status": "complete",
+      "action": "simulate_block_and_notify"
+    },
+    {
+      "ip": "192.0.2.30",
+      "alerts": 8,
+      "dns_requests": 0,
+      "severity": 1.0,
+      "malicious": 1,
+      "frequency_factor": 0.8,
+      "reputation_factor": 0.2,
+      "risk_score": 61.0,
+      "level": "high",
+      "status": "complete",
+      "action": "notify"
+    },
+    {
+      "ip": "192.0.2.44",
+      "alerts": 0,
+      "dns_requests": 5,
+      "severity": null,
+      "malicious": null,
+      "frequency_factor": 0.0,
+      "reputation_factor": null,
+      "risk_score": null,
+      "level": null,
+      "status": "insufficient_data",
+      "action": "warn_unverified"
+    },
+    {
+      "ip": "198.51.100.10",
+      "alerts": 5,
+      "dns_requests": 0,
+      "severity": 0.6,
+      "malicious": 2,
+      "frequency_factor": 0.5,
+      "reputation_factor": 0.4,
+      "risk_score": 48.5,
+      "level": "medium",
+      "status": "complete",
+      "action": "console"
+    },
+    {
+      "ip": "203.0.113.20",
+      "alerts": 2,
+      "dns_requests": 0,
+      "severity": 0.2,
+      "malicious": 0,
+      "frequency_factor": 0.2,
+      "reputation_factor": 0.0,
+      "risk_score": 12.0,
+      "level": "low",
+      "status": "complete",
+      "action": "log"
+    }
+  ]
+}
